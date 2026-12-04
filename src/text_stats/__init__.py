@@ -1,12 +1,12 @@
 def word_count(text):
   return len(text.split())
 
-def line_count(text)
+def line_count(text):
     if not text:
         return 0
     return len(text.splitlines())
 
-def longest_word(text)
+def longest_word(text):
     words = text.split()
     if not words:
       return ""
