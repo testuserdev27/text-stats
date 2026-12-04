@@ -1,5 +1,5 @@
 def word_count(text):
-  return len(text.split())
+    return len(text.split())
 
 def line_count(text):
     if not text:
