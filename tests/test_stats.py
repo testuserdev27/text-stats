@@ -15,7 +15,7 @@ def test_word_count_empty():
 def test_line_count():
     assert line_count("a\nb\nc") == 3
 
-def test_line_count():
+def test_line_count_empty():
     assert line_count("") == 0
 
 def test_longest_word():
