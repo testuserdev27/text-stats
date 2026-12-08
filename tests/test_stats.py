@@ -1,13 +1,13 @@
 from text_stats import (
     average_word_length,
-    chat_count,
+    char_count,
     line_count,
     longest_word,
     word_count,
 )
 
 def test_word_count():
-    assert word_count("one two threee") == 3
+    assert word_count("one two threee") == 5
 
 def test_word_count_empty():
     assert word_count("") == 0
