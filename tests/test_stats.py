@@ -1,6 +1,6 @@
 from text_stats import (
     average_word_length,
-    chat_count,
+    char_count,
     line_count,
     longest_word,
     word_count,
