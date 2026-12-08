@@ -17,6 +17,6 @@ def char_count(text):
 
 def average_word_length(text):
     words = text.split()
-    if not words
+    if not words:
         return 0.0
     return sum(len(w) for w in words) / len(words)
