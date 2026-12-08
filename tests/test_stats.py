@@ -7,7 +7,7 @@ from text_stats import (
 )
 
 def test_word_count():
-    assert word_count("one two three") == 5
+    assert word_count("one two three") == 3
 
 def test_word_count_empty():
     assert word_count("") == 0
